@@ -29,6 +29,21 @@ Se utilizó **PySpark** para manejar los datos de forma distribuida y **Matplotl
 
 ---
 
+## ▶️ Cómo correrlo
+
+Requisitos: Python 3.12+ y Java 8, 11 o 17 (Apache Spark lo necesita para ejecutarse).
+
+```bash
+git clone https://github.com/TioSam77/Simulacion-Movilidad-Spark.git
+cd Simulacion-Movilidad-Spark
+pip install -r requirements.txt
+python main.py
+```
+
+El script procesa `viajes_bici.csv` y genera los resúmenes por estación y ruta (`resumen_origenes.csv`, `resumen_destinos.csv`, `rutas_populares.csv`) junto con la gráfica `grafica_origenes.png`.
+
+---
+
 ## 🗺️ Diagrama del proceso
 
 📎 [`Diagrama de flujo de vialidad.pdf`](./Diagrama%20de%20flujo%20de%20vialidad.pdf)
